@@ -2,3 +2,4 @@ desde pc local
 cambios en mi archivo en local
 
 haciendo nuevos cambios desde la pc
+Haciendo nuevos cambios desde repositorio
